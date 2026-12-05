@@ -1,0 +1,12 @@
+2026-12-01 10:00:01 INFO  [http] GET /api/documents 200 45ms
+2026-12-01 10:00:02 INFO  [http] POST /api/qa 200 1832ms
+2026-12-01 10:00:05 WARN  [db] slow query 1203ms
+2026-12-01 10:00:08 ERROR [service] java.lang.NullPointerException at Retriever.search
+2026-12-01 10:00:09 INFO  [http] POST /api/qa 200 2100ms
+2026-12-01 10:00:12 ERROR [db] java.sql.SQLException: locked
+2026-12-01 10:00:15 INFO  [http] GET /api/documents 200 38ms
+2026-12-01 10:00:18 ERROR [service] java.util.concurrent.TimeoutException: 30s
+2026-12-01 10:00:21 WARN  [cache] miss ratio 0.62
+2026-12-01 10:00:25 INFO  [http] POST /api/qa 200 8342ms
+2026-12-01 10:00:30 ERROR [service] java.lang.NullPointerException at Chunk.split
+2026-12-01 10:00:33 INFO  [http] POST /api/login 200 120ms
